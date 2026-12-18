@@ -1,0 +1,51 @@
+.chat-input {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  background-color: #f9f9f9;
+  border-top: 1px solid #e0e0e0;
+}
+
+textarea {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1em;
+  resize: none;
+  max-height: 120px;
+  min-height: 40px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+textarea:focus {
+  border-color: #0084ff;
+}
+
+textarea:disabled {
+  background-color: #f0f0f0;
+  color: #999;
+}
+
+.send-button {
+  padding: 10px 20px;
+  background-color: #0084ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.send-button:hover:not(:disabled) {
+  background-color: #0073e6;
+}
+
+.send-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
